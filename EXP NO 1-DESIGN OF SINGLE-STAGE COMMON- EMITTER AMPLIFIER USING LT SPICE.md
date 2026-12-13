@@ -1,3 +1,4 @@
+[EXP NO 1-DESIGN OF SINGLE-STAGE COMMON- EMITTER AMPLIFIER USING LT SPICE.pdf](https://github.com/user-attachments/files/36286955/EXP.NO.1-DESIGN.OF.SINGLE-STAGE.COMMON-.EMITTER.AMPLIFIER.USING.LT.SPICE.pdf)
 # Electronic-Circuits-EC1419
 
 <img width="686" height="718" alt="image" src="https://github.com/user-attachments/assets/17c40c51-e446-40dc-ae5e-529c6488707e" />
